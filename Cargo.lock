@@ -710,17 +710,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "ch06-02"
-version = "0.1.0"
-dependencies = [
- "eframe",
- "egui_plot",
- "image",
- "rand",
- "rfd",
-]
-
-[[package]]
 name = "clipboard-win"
 version = "5.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1870,6 +1859,17 @@ dependencies = [
  "bitflags 2.10.0",
  "libc",
  "redox_syscall 0.7.0",
+]
+
+[[package]]
+name = "lifegame"
+version = "0.1.0"
+dependencies = [
+ "eframe",
+ "egui_plot",
+ "image",
+ "rand",
+ "rfd",
 ]
 
 [[package]]
